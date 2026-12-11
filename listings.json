@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T07:34:54",
+  "generated": "2026-12-11T09:06:20",
   "listings": [
     {
       "source": "AtHome",
@@ -414,22 +414,6 @@
       "date_found": "2026-10-23",
       "lat": 34.632203,
       "lng": 136.311993
-    },
-    {
-      "source": "AtHome",
-      "title": "津市 大里窪田町（一身田駅） 2階建 ８ＤＫ",
-      "address": "津市 大里窪田町（一身田駅） 2階建 ８ＤＫ",
-      "price": "340万円",
-      "size": "660.00m² / 203.77m²",
-      "url": "https://www.athome.co.jp/kodate/1154888731/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple",
-      "image": "https://www.athome.co.jp/image_files/path/a3I1rGFcMkVMvSKdQpHVXg==",
-      "area": "Tsu, Mie",
-      "build_year": "1974",
-      "price_en": "¥3,400,000  (~$22,666 USD)",
-      "size_en": "204 m² building  /  660 m² land",
-      "date_found": "2026-11-27",
-      "lat": 34.771314,
-      "lng": 136.489196
     },
     {
       "source": "AtHome",
@@ -992,6 +976,22 @@
       "lng": 136.440416
     },
     {
+      "source": "AtHome",
+      "title": "津市 上弁財町津興（阿漕駅） 2階建 ６ＤＫ",
+      "address": "津市 上弁財町津興（阿漕駅） 2階建 ６ＤＫ",
+      "price": "1,100万円",
+      "size": "340.12m² / 108.48m²",
+      "url": "https://www.athome.co.jp/kodate/6992924159/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple",
+      "image": "https://www.athome.co.jp/image_files/path/0wp6yzXdTpBATN0WacZRqQ==",
+      "area": "Tsu, Mie",
+      "build_year": "1985",
+      "price_en": "¥11,000,000  (~$73,333 USD)",
+      "size_en": "108 m² building  /  340 m² land",
+      "date_found": "2026-12-11",
+      "lat": 34.706247,
+      "lng": 136.511578
+    },
+    {
       "source": "Suumo",
       "title": "大家族や二世帯にもおすすめの、10DKKのゆとりの大型和風住宅",
       "address": "静岡県御殿場市中畑主要地",
@@ -1481,19 +1481,35 @@
     },
     {
       "source": "Lifull Homes",
-      "title": "中古一戸建て鈴鹿市高塚町字北新地　中古一戸建てPR",
-      "address": "中古一戸建て鈴鹿市高塚町字北新地　中古一戸建てPR価格1,",
-      "price": "1,250万円",
-      "size": "266.85m²",
-      "url": "https://www.homes.co.jp/kodate/b-1574380000158/",
-      "image": "https://image.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F157438%2Fsale%2F158%2F2%2F1%2Fungq.jpg&width=208&height=138",
+      "title": "中古一戸建て鈴鹿市白子本町　店舗付き一戸建てPR",
+      "address": "中古一戸建て鈴鹿市白子本町　店舗付き一戸建てPR価格800",
+      "price": "800万円",
+      "size": "87.28m²",
+      "url": "https://www.homes.co.jp/kodate/b-1574380000218/",
+      "image": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F157438%2Fsale%2F218%2F2%2F1%2Fwrrc.jpg&width=208&height=138",
       "area": "Suzuka, Mie",
       "build_year": "",
-      "price_en": "¥12,500,000  (~$83,333 USD)",
-      "size_en": "267 m² land",
-      "date_found": "2026-12-10",
-      "lat": 34.906781,
-      "lng": 136.512733
+      "price_en": "¥8,000,000  (~$53,333 USD)",
+      "size_en": "87 m² land",
+      "date_found": "2026-12-11",
+      "lat": 34.833335,
+      "lng": 136.591437
+    },
+    {
+      "source": "Lifull Homes",
+      "title": "中古一戸建て鈴鹿市寺家1丁目　中古一戸建てPR",
+      "address": "中古一戸建て鈴鹿市寺家1丁目　中古一戸建てPR価格700万",
+      "price": "700万円",
+      "size": "218.91m²",
+      "url": "https://www.homes.co.jp/kodate/b-1574380000001/",
+      "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F157438%2Fsale%2F1%2F2%2F1%2Fdo3x.jpg&width=208&height=138",
+      "area": "Suzuka, Mie",
+      "build_year": "",
+      "price_en": "¥7,000,000  (~$46,666 USD)",
+      "size_en": "219 m² land",
+      "date_found": "2026-12-11",
+      "lat": 34.816731,
+      "lng": 136.579341
     },
     {
       "source": "Lifull Homes",
@@ -1638,6 +1654,22 @@
       "date_found": "2026-11-03",
       "lat": 34.812628,
       "lng": 136.408896
+    },
+    {
+      "source": "Lifull Homes",
+      "title": "中古一戸建て近鉄名古屋線 千里駅 徒歩16分",
+      "address": "歩16分三重県津市河芸町上野建築年（築年数）1977年07",
+      "price": "800万円",
+      "size": "466.31m² / 178.56m²",
+      "url": "https://www.homes.co.jp/kodate/b-1319090000328/",
+      "image": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F131909%2Fsale%2F328%2F2%2F2%2F1zlf.jpg&width=208&height=138",
+      "area": "Tsu, Mie",
+      "build_year": "1976",
+      "price_en": "¥8,000,000  (~$53,333 USD)",
+      "size_en": "179 m² building  /  466 m² land",
+      "date_found": "2026-12-11",
+      "lat": 34.791304,
+      "lng": 136.551882
     },
     {
       "source": "Lifull Homes",
