@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T07:33:49",
+  "generated": "2026-12-14T07:37:43",
   "listings": [
     {
       "source": "AtHome",
@@ -417,6 +417,22 @@
     },
     {
       "source": "AtHome",
+      "title": "津市 美杉町八手俣（伊勢竹原駅） 2階建 ６ＤＫ",
+      "address": "津市 美杉町八手俣（伊勢竹原駅） 2階建 ６",
+      "price": "290万円",
+      "size": "489.25m² / 121.53m²",
+      "url": "https://www.athome.co.jp/kodate/6989901072/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple",
+      "image": "https://www.athome.co.jp/image_files/path/kof-QjmPGHNbu_QKZT3xMQ==",
+      "area": "Tsu, Mie",
+      "build_year": "1980",
+      "price_en": "¥2,900,000  (~$19,333 USD)",
+      "size_en": "122 m² building  /  489 m² land",
+      "date_found": "2026-10-25",
+      "lat": 34.595286,
+      "lng": 136.309385
+    },
+    {
+      "source": "AtHome",
       "title": "津市 安濃町妙法寺（津新町駅） 2階建 ７ＬＤＫ",
       "address": "津市 安濃町妙法寺（津新町駅） 2階建 ７Ｌ",
       "price": "300万円",
@@ -526,22 +542,6 @@
       "date_found": "2026-10-23",
       "lat": 34.698216,
       "lng": 136.347647
-    },
-    {
-      "source": "AtHome",
-      "title": "津市 美杉町八手俣（伊勢竹原駅） 2階建 ６ＤＫ",
-      "address": "津市 美杉町八手俣（伊勢竹原駅） 2階建 ６",
-      "price": "390万円",
-      "size": "489.25m² / 121.53m²",
-      "url": "https://www.athome.co.jp/kodate/6989901072/?DOWN=1&BKLISTID=001LPC&SEARCHDIV=1&sref=list_simple",
-      "image": "https://www.athome.co.jp/image_files/path/kof-QjmPGHNbu_QKZT3xMQ==",
-      "area": "Tsu, Mie",
-      "build_year": "1980",
-      "price_en": "¥3,900,000  (~$26,000 USD)",
-      "size_en": "122 m² building  /  489 m² land",
-      "date_found": "2026-10-25",
-      "lat": 34.595286,
-      "lng": 136.309385
     },
     {
       "source": "AtHome",
@@ -1057,22 +1057,6 @@
     },
     {
       "source": "Suumo",
-      "title": "■週末土日は内覧会／100坪に６LDK和風住宅／主要部改装／駅まで徒歩６分",
-      "address": "三重県鈴鹿市長太栄町１-6-17",
-      "price": "1180万円",
-      "size": "333.14m2 / 119.24m2",
-      "url": "https://suumo.jp/chukoikkodate/mie/sc_suzuka/nc_22199568/",
-      "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F568%2F22199568%2F22199568_0001.jpg&w=192&h=144",
-      "area": "Suzuka, Mie",
-      "build_year": "",
-      "price_en": "¥11,800,000  (~$78,666 USD)",
-      "size_en": "119 m² building  /  333 m² land",
-      "date_found": "2026-11-20",
-      "lat": 34.893454,
-      "lng": 136.623444
-    },
-    {
-      "source": "Suumo",
       "title": "◇瓦屋根と木の外壁が印象的な和風住宅◇L字型のキッチンでお料理はかどる◇",
       "address": "三重県鈴鹿市長太栄町１",
       "price": "1180万円",
@@ -1086,6 +1070,22 @@
       "date_found": "2026-11-28",
       "lat": 34.893455,
       "lng": 136.62344
+    },
+    {
+      "source": "Suumo",
+      "title": "■週末土日は内覧会／100坪に６LDK和風住宅／主要部改装／駅まで徒歩６分",
+      "address": "三重県鈴鹿市長太栄町１-6-17",
+      "price": "1180万円",
+      "size": "333.14m2 / 119.24m2",
+      "url": "https://suumo.jp/chukoikkodate/mie/sc_suzuka/nc_22199568/",
+      "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F568%2F22199568%2F22199568_0001.jpg&w=192&h=144",
+      "area": "Suzuka, Mie",
+      "build_year": "",
+      "price_en": "¥11,800,000  (~$78,666 USD)",
+      "size_en": "119 m² building  /  333 m² land",
+      "date_found": "2026-11-20",
+      "lat": 34.893454,
+      "lng": 136.623444
     },
     {
       "source": "Suumo",
@@ -1121,6 +1121,22 @@
     },
     {
       "source": "Suumo",
+      "title": "◆バス停まで徒歩2分◆ＪＲ伊勢竹原駅まで徒歩17分◆土地面積約147坪",
+      "address": "三重県津市美杉町八手俣字梅ケ広23番、24番",
+      "price": "290万円",
+      "size": "489.25m2 / 121.53m2",
+      "url": "https://suumo.jp/chukoikkodate/mie/sc_tsu/nc_20434925/",
+      "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F925%2F20434925%2F20434925_0007.jpg&w=192&h=144",
+      "area": "Tsu, Mie",
+      "build_year": "",
+      "price_en": "¥2,900,000  (~$19,333 USD)",
+      "size_en": "122 m² building  /  489 m² land",
+      "date_found": "2026-11-05",
+      "lat": 34.595295,
+      "lng": 136.309448
+    },
+    {
+      "source": "Suumo",
       "title": "南面道路で陽当り良好！家城駅まで徒歩１０分！バス停すぐ近く！車庫あり！",
       "address": "三重県津市白山町藤",
       "price": "300万円",
@@ -1150,22 +1166,6 @@
       "date_found": "2026-12-03",
       "lat": 34.728259,
       "lng": 136.42116
-    },
-    {
-      "source": "Suumo",
-      "title": "◆バス停まで徒歩2分◆ＪＲ伊勢竹原駅まで徒歩17分◆土地面積約147坪",
-      "address": "三重県津市美杉町八手俣字梅ケ広23番、24番",
-      "price": "390万円",
-      "size": "489.25m2 / 121.53m2",
-      "url": "https://suumo.jp/chukoikkodate/mie/sc_tsu/nc_20434925/",
-      "image": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F925%2F20434925%2F20434925_0007.jpg&w=192&h=144",
-      "area": "Tsu, Mie",
-      "build_year": "",
-      "price_en": "¥3,900,000  (~$26,000 USD)",
-      "size_en": "122 m² building  /  489 m² land",
-      "date_found": "2026-11-05",
-      "lat": 34.595295,
-      "lng": 136.309448
     },
     {
       "source": "Suumo",
@@ -1657,6 +1657,22 @@
     },
     {
       "source": "Lifull Homes",
+      "title": "中古一戸建て津市白塚町　中古一戸建てPR",
+      "address": "中古一戸建て津市白塚町　中古一戸建てPR価格250万円所",
+      "price": "250万円",
+      "size": "160.62m²",
+      "url": "https://www.homes.co.jp/kodate/b-1574380000157/",
+      "image": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F157438%2Fsale%2F157%2F2%2F1%2Fckl6.jpg&width=208&height=138",
+      "area": "Tsu, Mie",
+      "build_year": "",
+      "price_en": "¥2,500,000  (~$16,666 USD)",
+      "size_en": "161 m² land",
+      "date_found": "2026-12-14",
+      "lat": 34.773976,
+      "lng": 136.537492
+    },
+    {
+      "source": "Lifull Homes",
       "title": "中古一戸建て片田団地",
       "address": ".5km三重県津市片田新町建築年（築年数）1991年05月",
       "price": "1,090万円",
@@ -1702,22 +1718,6 @@
       "date_found": "2026-11-03",
       "lat": 34.812628,
       "lng": 136.408896
-    },
-    {
-      "source": "Lifull Homes",
-      "title": "中古一戸建て中古戸建　津市白塚町PR",
-      "address": "建て中古戸建　津市白塚町PR価格580万円所在地三重県津市",
-      "price": "580万円",
-      "size": "202m²",
-      "url": "https://www.homes.co.jp/kodate/b-1523490000428/",
-      "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F152349%2Fsale%2F428%2F2%2F1%2Fa0r9.jpg&width=208&height=138",
-      "area": "Tsu, Mie",
-      "build_year": "",
-      "price_en": "¥5,800,000  (~$38,666 USD)",
-      "size_en": "202 m² land",
-      "date_found": "2026-12-13",
-      "lat": 34.774776,
-      "lng": 136.537349
     },
     {
       "source": "Lifull Homes",
