@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T13:54:48",
+  "generated": "2026-12-16T08:35:48",
   "listings": [
     {
       "source": "AtHome",
@@ -1473,6 +1473,22 @@
     },
     {
       "source": "Lifull Homes",
+      "title": "中古一戸建て鈴鹿市白子本町　店舗付き一戸建てPR",
+      "address": "中古一戸建て鈴鹿市白子本町　店舗付き一戸建てPR価格800",
+      "price": "800万円",
+      "size": "87.28m²",
+      "url": "https://www.homes.co.jp/kodate/b-1574380000218/",
+      "image": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F157438%2Fsale%2F218%2F2%2F1%2Fwrrc.jpg&width=208&height=138",
+      "area": "Suzuka, Mie",
+      "build_year": "",
+      "price_en": "¥8,000,000  (~$53,333 USD)",
+      "size_en": "87 m² land",
+      "date_found": "2026-12-16",
+      "lat": 34.833335,
+      "lng": 136.591437
+    },
+    {
+      "source": "Lifull Homes",
       "title": "中古一戸建て近鉄名古屋線 箕田駅 徒歩18分",
       "address": "18分三重県鈴鹿市上箕田1丁目建築年（築年数）1986年0",
       "price": "1,380万円",
@@ -1502,22 +1518,6 @@
       "date_found": "2026-11-28",
       "lat": 34.893451,
       "lng": 136.623439
-    },
-    {
-      "source": "Lifull Homes",
-      "title": "中古一戸建て鈴鹿市寺家1丁目　中古一戸建てPR",
-      "address": "中古一戸建て鈴鹿市寺家1丁目　中古一戸建てPR価格700万",
-      "price": "700万円",
-      "size": "218.91m²",
-      "url": "https://www.homes.co.jp/kodate/b-1574380000001/",
-      "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F157438%2Fsale%2F1%2F2%2F1%2Fdo3x.jpg&width=208&height=138",
-      "area": "Suzuka, Mie",
-      "build_year": "",
-      "price_en": "¥7,000,000  (~$46,666 USD)",
-      "size_en": "219 m² land",
-      "date_found": "2026-12-15",
-      "lat": 34.816731,
-      "lng": 136.579341
     },
     {
       "source": "Lifull Homes",
@@ -1585,19 +1585,19 @@
     },
     {
       "source": "Lifull Homes",
-      "title": "中古一戸建て榊原町PR",
-      "address": "中古一戸建て榊原町PR価格850万円所在地三重県津市榊原町",
-      "price": "850万円",
-      "size": "252.97m²",
-      "url": "https://www.homes.co.jp/kodate/b-1411090000228/",
-      "image": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F141109%2Fsale%2F228%2F2%2F1%2F6h2i.jpg&width=208&height=138",
+      "title": "中古一戸建て津市片田志袋町　戸建てPR",
+      "address": "中古一戸建て津市片田志袋町　戸建てPR価格1,399万円",
+      "price": "1,399万円",
+      "size": "272m²",
+      "url": "https://www.homes.co.jp/kodate/b-1220370000751/",
+      "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F122037%2Fsale%2F751%2F2%2F1%2Fhc4s.jpg&width=208&height=138",
       "area": "Tsu, Mie",
       "build_year": "",
-      "price_en": "¥8,500,000  (~$56,666 USD)",
-      "size_en": "253 m² land",
-      "date_found": "2026-12-15",
-      "lat": 34.703201,
-      "lng": 136.37535
+      "price_en": "¥13,990,000  (~$93,266 USD)",
+      "size_en": "272 m² land",
+      "date_found": "2026-12-16",
+      "lat": 34.717984,
+      "lng": 136.449026
     },
     {
       "source": "Lifull Homes",
@@ -1646,22 +1646,6 @@
       "date_found": "2026-11-03",
       "lat": 34.812628,
       "lng": 136.408896
-    },
-    {
-      "source": "Lifull Homes",
-      "title": "中古一戸建て津市片田新町65-10PR",
-      "address": "中古一戸建て津市片田新町65-10PR価格1,499万円",
-      "price": "1,499万円",
-      "size": "293.82m²",
-      "url": "https://www.homes.co.jp/kodate/b-1220370000716/",
-      "image": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F122037%2Fsale%2F716%2F2%2F1%2F0y89.jpg&width=208&height=138",
-      "area": "Tsu, Mie",
-      "build_year": "",
-      "price_en": "¥14,990,000  (~$99,933 USD)",
-      "size_en": "294 m² land",
-      "date_found": "2026-12-13",
-      "lat": 34.701628,
-      "lng": 136.439183
     },
     {
       "source": "Lifull Homes",
